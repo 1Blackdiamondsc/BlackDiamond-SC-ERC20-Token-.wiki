@@ -1,0 +1,2 @@
+Welcome to the BlackDiamond-SC-ERC20-Token- wiki!
+BlackDiamond SC Token, is the crypto currency, financial, and economical instrument that governs the BlackDiamond SC Blockchain & decentralized network.
